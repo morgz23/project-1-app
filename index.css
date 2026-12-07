@@ -1,0 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
+
+:root {
+	font-family: 'DM Sans', sans-serif;
+	font-synthesis: none;
+	text-rendering: optimizeLegibility;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+	color: #232720;
+	background: #fff;
+}
+
+html { min-width: 320px; background: #fff; }
+body { min-width: 320px; min-height: 100vh; margin: 0; background: #fff; }
+#root { min-height: 100vh; background: #fff; }
